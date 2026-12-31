@@ -1,0 +1,103 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.modelry",
+    "module": "client",
+    "version": "1.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "client-1.1.0.jar",
+          "url": "client-1.1.0.jar",
+          "size": 21146,
+          "sha512": "15d38da5fcd9351839067efeee4d94bb5792180ecedde7267591f57167c973d4f6365bd8dd70793b220647636e37aceaa84dd0a9c47f0cf79c48fa64d398b8e4",
+          "sha256": "51567abb1728bc2abb861758eb682c5a0cb441c2b2ded17c18f89a500abdfc7c",
+          "sha1": "2cdfffba3e5e7a594575858983cf263bf52342bd",
+          "md5": "25aa78f5639e7db2e903edfe15e6ca0a"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.8.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "client-1.1.0.jar",
+          "url": "client-1.1.0.jar",
+          "size": 21146,
+          "sha512": "15d38da5fcd9351839067efeee4d94bb5792180ecedde7267591f57167c973d4f6365bd8dd70793b220647636e37aceaa84dd0a9c47f0cf79c48fa64d398b8e4",
+          "sha256": "51567abb1728bc2abb861758eb682c5a0cb441c2b2ded17c18f89a500abdfc7c",
+          "sha1": "2cdfffba3e5e7a594575858983cf263bf52342bd",
+          "md5": "25aa78f5639e7db2e903edfe15e6ca0a"
+        }
+      ]
+    }
+  ]
+}
